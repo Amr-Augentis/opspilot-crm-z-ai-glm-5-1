@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent-600 hover:bg-accent-700 text-white font-medium px-4 py-2 rounded-md transition-colors focus-visible:ring-2 focus-visible:ring-accent-500 focus-visible:ring-offset-2;
+  }
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-50 text-gray-700 font-medium px-4 py-2 rounded-md border border-gray-300 transition-colors focus-visible:ring-2 focus-visible:ring-accent-500 focus-visible:ring-offset-2;
+  }
+  .btn-ghost {
+    @apply text-gray-600 hover:text-gray-900 hover:bg-gray-100 font-medium px-3 py-1.5 rounded-md transition-colors;
+  }
+  .card {
+    @apply bg-white rounded-lg border border-gray-200 shadow-sm;
+  }
+  .input-field {
+    @apply block w-full rounded-md border-gray-300 shadow-sm focus:border-accent-500 focus:ring-accent-500 sm:text-sm px-3 py-2 border;
+  }
+  .select-field {
+    @apply block w-full rounded-md border-gray-300 shadow-sm focus:border-accent-500 focus:ring-accent-500 sm:text-sm px-3 py-2 border bg-white;
+  }
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded text-xs font-medium;
+  }
+  .badge-lead {
+    @apply badge bg-blue-100 text-blue-800;
+  }
+  .badge-active {
+    @apply badge bg-green-100 text-green-800;
+  }
+  .badge-at_risk {
+    @apply badge bg-red-100 text-red-800;
+  }
+  .badge-closed {
+    @apply badge bg-gray-100 text-gray-800;
+  }
+  .badge-open {
+    @apply badge bg-blue-100 text-blue-800;
+  }
+  .badge-completed {
+    @apply badge bg-green-100 text-green-800;
+  }
+  .badge-high {
+    @apply badge bg-red-100 text-red-800;
+  }
+  .badge-medium {
+    @apply badge bg-yellow-100 text-yellow-800;
+  }
+  .badge-low {
+    @apply badge bg-gray-100 text-gray-600;
+  }
+  .badge-qualified {
+    @apply badge bg-blue-100 text-blue-800;
+  }
+  .badge-proposal {
+    @apply badge bg-purple-100 text-purple-800;
+  }
+  .badge-negotiation {
+    @apply badge bg-yellow-100 text-yellow-800;
+  }
+  .badge-won {
+    @apply badge bg-green-100 text-green-800;
+  }
+  .badge-lost {
+    @apply badge bg-red-100 text-red-800;
+  }
+}
